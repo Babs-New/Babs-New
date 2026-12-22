@@ -1,269 +1,173 @@
-<!-- ===================================================== -->
-<!-- BABSCODE | ENGINEERING PROFILE -->
-<!-- ===================================================== -->
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1120&height=8" width="100%" />
-</p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:10243A,100:0891B2&height=170&section=header&text=BABSCODE&fontSize=48&fontColor=22D3EE&fontAlignY=42&desc=MECHATRONICS%20ENGINEER%20%7C%20ROBOTICS%20%7C%20AUTOMATION&descSize=13&descColor=94A3B8&descAlignY=66" width="100%" />
-</p>
-
-
-<p align="center">
-  <a href="mailto:babscoding@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-EMAIL-0B1120?style=flat-square&labelColor=0891B2&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Babs-New">
-    <img src="https://img.shields.io/badge/GITHUB-BABS--NEW-0B1120?style=flat-square&labelColor=0891B2&logo=github&logoColor=white" />
-  </a>
-</p>
-
-
-<p align="center">
-  <code>ENGINEERING / AUTOMATION / ROBOTICS / INTELLIGENCE</code>
-</p>
-
-
----
-
-
-### // 01 — SYSTEM OVERVIEW
-
-
-I'm **Babacar THIAM**, a Mechatronics Engineer focused on designing and integrating intelligent engineering systems.
-
-
-I work at the intersection of mechanical engineering, industrial automation, robotics, embedded systems, artificial intelligence and software development.
-
-
-My approach combines the complete engineering lifecycle:
-
-
-- Mechanical design and system architecture.
-- Industrial automation and motion control.
-- Robotics and autonomous systems.
-- Computer vision and artificial intelligence.
-- Simulation and digital twin development.
-- Software and embedded system integration.
-
-
-> **Design it. Model it. Simulate it. Automate it. Make it intelligent.**
-
-
----
-
-
-### // 02 — ENGINEERING DOMAINS
-
-
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>01 / INDUSTRIAL AUTOMATION</strong><br/>
-      <sub>PLC · HMI · SCADA · Commissioning</sub>
-      <p>Industrial control systems, supervision, debugging and process optimization.</p>
+    <td valign="top" width="55%" style="padding: 10px;">
+
+
+## About Me
+
+
+### Babs Code  
+**Mechatronics Engineer**  
+*Industrial Automation • Mechanics • Robotics • Digital Twin*
+
+
+I design and integrate complete mechatronic systems: industrial automation, mechanical design, mobile robotics, AI vision, simulation and digital twins.
+
+
+---
+
+
+## Tech Stack
+
+
+### Robotics / Simulation / AI
+<div style="background-color:#0B1120; padding:12px; border-radius:8px; margin:8px 0;">
+<p>
+  <img src="https://img.shields.io/badge/ROS-0A0FF9?style=plastic&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/ROS2-22314E?style=plastic&logo=ros&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-white?style=plastic&logo=opencv&logoColor=5C3EE8" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=plastic&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Isaac%20Sim-76B900?style=plastic&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Isaac%20Lab-76B900?style=plastic&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=plastic&logo=unity&logoColor=white" />
+</p>
+</div>
+
+
+### Industrial Automation
+<div style="background-color:#0B1120; padding:12px; border-radius:8px; margin:8px 0;">
+<p>
+  <img src="https://img.shields.io/badge/Schneider-3DCD58?style=plastic&logo=schneider-electric&logoColor=white" />
+  <img src="https://img.shields.io/badge/Control%20Expert-3DCD58?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/EcoStruxure-2EB67D?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vijeo-1F8A70?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/PCVue-005BAC?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Siemens-009999?style=plastic&logo=siemens&logoColor=white" />
+  <img src="https://img.shields.io/badge/TIA%20Portal-009999?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/WinCC-0078D4?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/SINAMICS%20Drive-00A6A6?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Motion%20Control-6A5ACD?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/B%26R-FF6600?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/AVEVA-2E8B57?style=plastic&logoColor=white" />
+</p>
+</div>
+
+
+### CAD / Mechanics / Design
+<div style="background-color:#0B1120; padding:12px; border-radius:8px; margin:8px 0;">
+<p>
+  <img src="https://img.shields.io/badge/SolidWorks-FF0000?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fusion%20360-FF6C00?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=plastic&logo=autodesk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adams%20View-1F4E79?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/KeyShot-2F2F2F?style=plastic&logoColor=white" />
+  <img src="https://img.shields.io/badge/SketchUp-005F9E?style=plastic&logo=sketchup&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=plastic&logo=blender&logoColor=white" />
+</p>
+</div>
+
+
+### Programming / Software
+<div style="background-color:#0B1120; padding:12px; border-radius:8px; margin:8px 0;">
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=plastic&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=plastic&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=plastic&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=plastic&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=plastic&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=plastic&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=plastic&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=plastic&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=plastic&logo=vercel&logoColor=white" />
+</p>
+</div>
+
+
+### Embedded / Hardware / Manufacturing
+<div style="background-color:#0B1120; padding:12px; border-radius:8px; margin:8px 0;">
+<p>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=plastic&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=plastic&logo=raspberrypi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zigbee-EB0443?style=plastic&logo=zigbee&logoColor=white" />
+  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=plastic&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/CUDA-000000?style=plastic&logo=nvidia&logoColor=green" />
+  <img src="https://img.shields.io/badge/Bambu%20Lab-00AE42?style=plastic&logoColor=white" />
+</p>
+</div>
+
+
+### Tools / Workflow
+<div style="background-color:#0B1120; padding:12px; border-radius:8px; margin:8px 0;">
+<p>
+  <img src="https://img.shields.io/badge/Git-F05033?style=plastic&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-121011?style=plastic&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=plastic&logo=pycharm&logoColor=white" />
+  <img src="https://img.shields.io/badge/draw.io-F08705?style=plastic&logo=diagramsdotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=plastic&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe-FF0000?style=plastic&logo=adobe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=plastic&logo=adobeillustrator&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe%20XD-470137?style=plastic&logo=adobexd&logoColor=FF61F6" />
+  <img src="https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26?style=plastic&logo=adobecreativecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-FFFFFF?style=plastic&logo=matplotlib&logoColor=black" />
+</p>
+</div>
+
+
+---
+
+
+## Contact Me
+
+
+- **Email:** [babscoding@gmail.com](mailto:babscoding@gmail.com)
+
+
     </td>
-    <td width="50%" valign="top">
-      <strong>02 / CONTROL ENGINEERING</strong><br/>
-      <sub>PID · SERVO · MOTION CONTROL</sub>
-      <p>Dynamic systems, axis synchronization, servo drives and control architectures.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 / ROBOTICS</strong><br/>
-      <sub>ROS · ROS2 · MOBILE ROBOTS</sub>
-      <p>Robot architecture, navigation, sensors and autonomous systems.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 / DIGITAL TWIN</strong><br/>
-      <sub>ISAAC SIM · ISAAC LAB · GAZEBO</sub>
-      <p>Virtual environments, simulation, robotics testing and system validation.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>05 / AI & COMPUTER VISION</strong><br/>
-      <sub>OPENCV · YOLO · TENSORFLOW</sub>
-      <p>Machine vision, object detection, sensor fusion and intelligent perception.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>06 / MECHANICAL ENGINEERING</strong><br/>
-      <sub>CAD · KINEMATICS · DESIGN</sub>
-      <p>Mechanical modeling, design, 3D visualization and engineering validation.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>07 / EMBEDDED SYSTEMS</strong><br/>
-      <sub>ARDUINO · RASPBERRY PI · CUDA</sub>
-      <p>Hardware integration, instrumentation, embedded computing and remote I/O.</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>08 / SOFTWARE ENGINEERING</strong><br/>
-      <sub>PYTHON · C++ · WEB · MOBILE</sub>
-      <p>Engineering applications, automation tools and software development.</p>
+    <td valign="top" width="45%" style="padding: 10px; background-color:#0B1120; border-radius:8px;">
+
+
+## Skills
+
+
+<div style="background-color:#111827; padding:12px; border-radius:8px; margin-bottom:12px;">
+
+
+- **Industrial Automation:** PLC programming, HMI/SCADA, commissioning, debugging, supervision
+  
+- **Control & Motion:** PID control, servo systems, axis synchronization, motion control
+  
+- **PLC / SCADA Tools:** Control Expert, EcoStruxure, TIA Portal, WinCC, Vijeo Designer, PCVue, AVEVA, B&R Automation Studio
+  
+- **Robotics & Digital Twin:** ROS, ROS2, Isaac Sim, Isaac Lab, Gazebo, mobile robotics
+  
+- **Vision & AI:** OpenCV, YOLO, machine vision, sensor fusion
+  
+- **Mechanical Design:** SolidWorks, Fusion 360, AutoCAD, kinematic modeling
+  
+- **Embedded Systems:** Raspberry Pi, Arduino, remote I/O, instrumentation
+  
+- **Software Development:** Python, C, C++, C#, JavaScript, Dart, Flutter, React, Node.js
+  
+- **Engineering:** functional analysis, technical validation, site testing, process optimization
+
+
+</div>
+
+
+## GitHub Stats
+
+
+<img src="https://github-stats-extended.vercel.app/api?username=Babs-New&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&icon_color=38BDF8" width="100%" />
+
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Babs-New&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&langs_count=8" width="100%" />
+
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Babs-New&theme=tokyonight&hide_border=true&background=0B1120&ring=22D3EE&fire=38BDF8" width="100%" />
+
+
     </td>
   </tr>
 </table>
-
-
----
-
-
-### // 03 — TECHNOLOGY STACK
-
-
-**ROBOTICS / SIMULATION / AI**
-
-
-<p>
-  <img src="https://img.shields.io/badge/ROS-0B1120?style=flat-square&logo=ros&logoColor=22D3EE"/>
-  <img src="https://img.shields.io/badge/ROS2-0B1120?style=flat-square&logo=ros&logoColor=22D3EE"/>
-  <img src="https://img.shields.io/badge/OpenCV-0B1120?style=flat-square&logo=opencv&logoColor=22D3EE"/>
-  <img src="https://img.shields.io/badge/TensorFlow-0B1120?style=flat-square&logo=tensorflow&logoColor=FF6F00"/>
-  <img src="https://img.shields.io/badge/YOLO-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Isaac_Sim-0B1120?style=flat-square&logo=nvidia&logoColor=76B900"/>
-  <img src="https://img.shields.io/badge/Isaac_Lab-0B1120?style=flat-square&logo=nvidia&logoColor=76B900"/>
-  <img src="https://img.shields.io/badge/Gazebo-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Unity-0B1120?style=flat-square&logo=unity"/>
-</p>
-
-
-**INDUSTRIAL AUTOMATION / CONTROL**
-
-
-<p>
-  <img src="https://img.shields.io/badge/Schneider-0B1120?style=flat-square&logo=schneider-electric"/>
-  <img src="https://img.shields.io/badge/Control_Expert-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/EcoStruxure-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Vijeo-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/PCVue-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Siemens-0B1120?style=flat-square&logo=siemens"/>
-  <img src="https://img.shields.io/badge/TIA_Portal-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/WinCC-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SINAMICS-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/B%26R-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AVEVA-0B1120?style=flat-square"/>
-</p>
-
-
-**MECHANICAL DESIGN / CAD**
-
-
-<p>
-  <img src="https://img.shields.io/badge/SolidWorks-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Fusion_360-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AutoCAD-0B1120?style=flat-square&logo=autodesk"/>
-  <img src="https://img.shields.io/badge/Adams_View-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/KeyShot-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SketchUp-0B1120?style=flat-square&logo=sketchup"/>
-  <img src="https://img.shields.io/badge/Blender-0B1120?style=flat-square&logo=blender"/>
-</p>
-
-
-**PROGRAMMING / SOFTWARE**
-
-
-<p>
-  <img src="https://img.shields.io/badge/C-0B1120?style=flat-square&logo=c"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-0B1120?style=flat-square&logo=cplusplus"/>
-  <img src="https://img.shields.io/badge/C%23-0B1120?style=flat-square&logo=csharp"/>
-  <img src="https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python"/>
-  <img src="https://img.shields.io/badge/JavaScript-0B1120?style=flat-square&logo=javascript"/>
-  <img src="https://img.shields.io/badge/Dart-0B1120?style=flat-square&logo=dart"/>
-  <img src="https://img.shields.io/badge/Node.js-0B1120?style=flat-square&logo=nodedotjs"/>
-  <img src="https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react"/>
-  <img src="https://img.shields.io/badge/Flutter-0B1120?style=flat-square&logo=flutter"/>
-  <img src="https://img.shields.io/badge/Firebase-0B1120?style=flat-square&logo=firebase"/>
-  <img src="https://img.shields.io/badge/Vercel-0B1120?style=flat-square&logo=vercel"/>
-</p>
-
-
-**EMBEDDED / HARDWARE / MANUFACTURING**
-
-
-<p>
-  <img src="https://img.shields.io/badge/Arduino-0B1120?style=flat-square&logo=arduino"/>
-  <img src="https://img.shields.io/badge/Raspberry_Pi-0B1120?style=flat-square&logo=raspberrypi"/>
-  <img src="https://img.shields.io/badge/NVIDIA-0B1120?style=flat-square&logo=nvidia"/>
-  <img src="https://img.shields.io/badge/CUDA-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Zigbee-0B1120?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Bambu_Lab-0B1120?style=flat-square"/>
-</p>
-
-
-**ENGINEERING TOOLS / WORKFLOW**
-
-
-<p>
-  <img src="https://img.shields.io/badge/Git-0B1120?style=flat-square&logo=git"/>
-  <img src="https://img.shields.io/badge/GitHub-0B1120?style=flat-square&logo=github"/>
-  <img src="https://img.shields.io/badge/PyCharm-0B1120?style=flat-square&logo=pycharm"/>
-  <img src="https://img.shields.io/badge/Figma-0B1120?style=flat-square&logo=figma"/>
-  <img src="https://img.shields.io/badge/draw.io-0B1120?style=flat-square&logo=diagramsdotnet"/>
-  <img src="https://img.shields.io/badge/Adobe-0B1120?style=flat-square&logo=adobe"/>
-  <img src="https://img.shields.io/badge/Matplotlib-0B1120?style=flat-square"/>
-</p>
-
-
----
-
-
-### // 04 — GITHUB ANALYTICS
-
-
-<p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Babs-New&show_icons=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&icon_color=38BDF8&border_color=1E293B" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Babs-New&layout=compact&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&border_color=1E293B&langs_count=8" />
-</p>
-
-
-<p align="center">
-  <img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=Babs-New&background=0B1120&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=CBD5E1&sideNums=CBD5E1&dates=64748B&hide_border=true" />
-</p>
-
-
----
-
-
-### // 05 — ENGINEERING PRINCIPLES
-
-
-| Principle       | Approach                                                    |
-| :-------------- | :---------------------------------------------------------- |
-| SYSTEM THINKING | Integrating mechanical, electrical and software subsystems. |
-| PRECISION       | Designing reliable and validated engineering solutions.     |
-| AUTOMATION      | Developing efficient industrial control architectures.      |
-| INNOVATION      | Combining robotics, AI and embedded technologies.           |
-| OPTIMIZATION    | Improving performance, reliability and efficiency.          |
-
-
----
-
-
-### // 06 — CONNECT
-
-
-<p align="center">
-  <a href="mailto:babscoding@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-BABSCODING%40GMAIL.COM-0B1120?style=flat-square&labelColor=0891B2&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Babs-New">
-    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-0B1120?style=flat-square&labelColor=0891B2&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-
-<p align="center">
-  <sub>BABSCODE_ // ENGINEERING IDEAS INTO INTELLIGENT SYSTEMS</sub>
-</p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1120&height=8" width="100%" />
-</p>
