@@ -160,57 +160,28 @@ I design and integrate complete mechatronic systems: industrial automation, mech
 ## Skills
 
 
-<div style="background:linear-gradient(135deg,#0891B2,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Industrial Automation</strong><br>
-PLC programming · HMI/SCADA · Commissioning · Debugging · Supervision
-</div>
+<div style="background-color:#111827; padding:12px; border-radius:8px; margin-bottom:12px;">
 
 
-<div style="background:linear-gradient(135deg,#06B6D4,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Control & Motion</strong><br>
-PID control · Servo systems · Axis synchronization · Motion control
-</div>
+- **Industrial Automation:** PLC programming, HMI/SCADA, commissioning, debugging, supervision
+  
+- **Control & Motion:** PID control, servo systems, axis synchronization, motion control
+  
+- **PLC / SCADA Tools:** Control Expert, EcoStruxure, TIA Portal, WinCC, Vijeo Designer, PCVue, AVEVA, B&R Automation Studio
+  
+- **Robotics & Digital Twin:** ROS, ROS2, Isaac Sim, Isaac Lab, Gazebo, mobile robotics
+  
+- **Vision & AI:** OpenCV, YOLO, machine vision, sensor fusion
+  
+- **Mechanical Design:** SolidWorks, Fusion 360, AutoCAD, kinematic modeling
+  
+- **Embedded Systems:** Raspberry Pi, Arduino, remote I/O, instrumentation
+  
+- **Software Development:** Python, C, C++, C#, JavaScript, Dart, Flutter, React, Node.js
+  
+- **Engineering:** functional analysis, technical validation, site testing, process optimization
 
 
-<div style="background:linear-gradient(135deg,#22D3EE,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>PLC / SCADA Tools</strong><br>
-Control Expert · EcoStruxure · TIA Portal · WinCC · Vijeo · PCVue · AVEVA · B&R
-</div>
-
-
-<div style="background:linear-gradient(135deg,#38BDF8,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Robotics & Digital Twin</strong><br>
-ROS · ROS2 · Isaac Sim · Isaac Lab · Gazebo · Mobile robotics
-</div>
-
-
-<div style="background:linear-gradient(135deg,#0EA5E9,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Vision & AI</strong><br>
-OpenCV · YOLO · Machine vision · Sensor fusion
-</div>
-
-
-<div style="background:linear-gradient(135deg,#0284C7,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Mechanical Design</strong><br>
-SolidWorks · Fusion 360 · AutoCAD · Kinematic modeling
-</div>
-
-
-<div style="background:linear-gradient(135deg,#0369A1,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Embedded Systems</strong><br>
-Raspberry Pi · Arduino · Remote I/O · Instrumentation
-</div>
-
-
-<div style="background:linear-gradient(135deg,#075985,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:10px; color:#E0F2FE;">
-<strong>Software Development</strong><br>
-Python · C · C++ · C# · JavaScript · Dart · Flutter · React · Node.js
-</div>
-
-
-<div style="background:linear-gradient(135deg,#0C4A6E,#0B1120); padding:10px 12px; border-radius:8px; margin-bottom:14px; color:#E0F2FE;">
-<strong>Engineering</strong><br>
-Functional analysis · Technical validation · Site testing · Process optimization
 </div>
 
 
